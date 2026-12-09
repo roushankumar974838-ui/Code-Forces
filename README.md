@@ -6,23 +6,44 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 3 |
+| 2 | 6 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [greedy](#greedy) (1)
 - [implementation](#implementation) (1)
+- [math](#math) (1)
+- [number theory](#number-theory) (1)
 - [sortings](#sortings) (1)
 - [strings](#strings) (1)
 
 ---
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [Python 3](https://github.com/roushankumar974838-ui/Code-Forces/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.py) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | 800 | [Python 3](https://github.com/roushankumar974838-ui/Code-Forces/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.py) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [Python 3](https://github.com/roushankumar974838-ui/Code-Forces/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.py) |
+
+### number theory
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2241A | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | 800 | [Python 3](https://github.com/roushankumar974838-ui/Code-Forces/blob/HEAD/2241/A%20-%20Divide%20and%20Conquer/solution.py) |
 
 ### sortings
 
